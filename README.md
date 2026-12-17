@@ -6,7 +6,7 @@ Proyek implementasi standar penggunaan Git untuk Pertemuan Minggu ke-10 mata kul
 - Node.js & npm
 - Git & GitHub
 - Husky (Git Hooks)
-- commitlint (@commitlint/cli & @commitlint/config-conventional)
+- commitlint (`@commitlint/cli` & `@commitlint/config-conventional`)
 - lint-staged
 
 ## Menjalankan Validasi Lokal
